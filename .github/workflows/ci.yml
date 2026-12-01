@@ -1,0 +1,21 @@
+name: Basic CI
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build successful
+        run: echo "Build successful"
+
+      - name: List files
+        run: ls -la
+
+      - name: Check index.html exists
+        run: test -f index.html
